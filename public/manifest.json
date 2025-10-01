@@ -1,0 +1,14 @@
+{
+  "name": "DePIN Mapper",
+  "description": "DePIN Mapper is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://4f7229a6-a921-49cb-aa93-654a237574f7.vercel.app",
+  "properties": {
+    "app": {
+      "name": "DePIN Mapper",
+      "description": "DePIN Mapper is a Base Mini App built with Zara.",
+      "url": "https://4f7229a6-a921-49cb-aa93-654a237574f7.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

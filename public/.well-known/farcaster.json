@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "DePIN Mapper",
+    "subtitle": "Built with Zara",
+    "description": "DePIN Mapper is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://4f7229a6a92149cbaa93654a237574f7-ugm8.vercel.app",
+    "splashImageUrl": "https://4f7229a6a92149cbaa93654a237574f7-ugm8.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://4f7229a6a92149cbaa93654a237574f7-ugm8.vercel.app/image.png",
+    "tagline": "DePIN Mapper",
+    "screenshotUrls": [
+      "https://4f7229a6a92149cbaa93654a237574f7-ugm8.vercel.app/screenshot.png",
+      "https://4f7229a6a92149cbaa93654a237574f7-ugm8.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://4f7229a6a92149cbaa93654a237574f7-ugm8.vercel.app/api/webhook"
+  }
+}
